@@ -16,6 +16,7 @@ public class quick {
                 a[i]=t;
             }
         }
+        
         int t=a[i+1];
         a[i+1]=a[pi];
         a[pi]=t;
